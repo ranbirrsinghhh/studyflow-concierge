@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+_codex_video_review/
+.env
+.venv/
+node_modules/

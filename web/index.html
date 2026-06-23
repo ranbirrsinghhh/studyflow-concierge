@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StudyFlow Concierge</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Concierge Agent</p>
+        <h1>StudyFlow Concierge</h1>
+      </div>
+      <div class="status-pill">
+        <span class="dot"></span>
+        Local-first
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="chat-panel" aria-label="Agent chat">
+        <div class="panel-head">
+          <div>
+            <h2>Agent Desk</h2>
+            <p>Turn messy deadlines into an action plan.</p>
+          </div>
+          <button id="seedBtn" class="icon-text" type="button" title="Load demo prompt">
+            <span aria-hidden="true">+</span>
+            Demo
+          </button>
+        </div>
+
+        <div id="chatLog" class="chat-log" aria-live="polite">
+          <article class="message agent">
+            <strong>StudyFlow</strong>
+            <p>Tell me your deadlines in plain language. I will extract tasks, prioritize them, and build a study plan.</p>
+          </article>
+        </div>
+
+        <form id="chatForm" class="composer">
+          <label class="sr-only" for="messageInput">Message</label>
+          <textarea id="messageInput" rows="4" maxlength="2000" placeholder="Example: I have a DBMS assignment due Friday and capstone video due next week. Make me a plan."></textarea>
+          <button class="send" type="submit" title="Send message">
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </form>
+      </section>
+
+      <aside class="insights" aria-label="Plan and reminders">
+        <section class="module">
+          <div class="module-head">
+            <h2>Next Actions</h2>
+            <button id="refreshBtn" class="ghost" type="button" title="Refresh dashboard">R</button>
+          </div>
+          <div id="planList" class="plan-list empty">No open tasks yet.</div>
+        </section>
+
+        <section class="module">
+          <h2>Reminder Feed</h2>
+          <ul id="reminderList" class="reminders">
+            <li>Add a deadline to generate reminders.</li>
+          </ul>
+        </section>
+
+        <section class="module security">
+          <h2>Privacy Guard</h2>
+          <dl>
+            <div>
+              <dt>Storage</dt>
+              <dd>Local JSON file</dd>
+            </div>
+            <div>
+              <dt>Secrets</dt>
+              <dd>No API keys required</dd>
+            </div>
+            <div>
+              <dt>Validation</dt>
+              <dd>Input sanitized</dd>
+            </div>
+          </dl>
+        </section>
+      </aside>
+    </main>
+
+    <section class="tasks-section" aria-label="Task board">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Saved locally</p>
+          <h2>Task Board</h2>
+        </div>
+        <button id="clearBtn" class="danger" type="button">Clear Demo Data</button>
+      </div>
+      <div id="taskGrid" class="task-grid"></div>
+    </section>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
