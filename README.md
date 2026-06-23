@@ -1,5 +1,7 @@
 # StudyFlow Concierge
 
+**GitHub Repository:** [ranbirrsinghhh/studyflow-concierge](https://github.com/ranbirrsinghhh/studyflow-concierge)
+
 StudyFlow Concierge is a local-first AI agent demo for the **Concierge Agents** track. It helps students turn messy deadline messages into tasks, priorities, reminders, and next actions.
 
 ## Features

@@ -69,3 +69,8 @@ I chose the Concierge Agents track because the project solves an individual work
 ## Value
 
 StudyFlow Concierge helps students move from stress to action. It reduces the effort of manually organizing deadlines, highlights urgent work, and gives a clear next step. It can be extended with calendar export, notifications, voice input, or a real LLM later, but the current version already demonstrates a complete agent workflow.
+
+## Project Links
+
+- **GitHub Repository**: [ranbirrsinghhh/studyflow-concierge](https://github.com/ranbirrsinghhh/studyflow-concierge)
+- **Demo Video (YouTube)**: [Insert your YouTube video link here]
